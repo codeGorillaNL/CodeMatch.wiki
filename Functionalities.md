@@ -1,0 +1,1 @@
+* **Localization** : The front-end (client-side) is written primary in HTML, CSS and Javascript and for mobile translated by Ionic.
