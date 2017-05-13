@@ -1,1 +1,1 @@
-* **Localization** : The front-end (client-side) is written primary in HTML, CSS and Javascript and for mobile translated by Ionic.
+* **Localization** : The languages that are installed are English, Dutch. The front-end (client-side) is written primary in HTML, CSS and Javascript and for mobile translated by Ionic.
