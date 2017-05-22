@@ -1,0 +1,9 @@
+**Pagina (Wie is codeGorilla)** <BR>
+Iedereen wil een onderdeel van de toekomst zijn. Een toekomst waarin banen verdwijnen en nieuwe banen verschijnen. De nieuwe banen zijn binnen robotisering, automatisering, kunstmatige intelligentie, app- en web development, blockchain of zelfs bio-engineering. 
+Bij CodeGorilla vinden wij geslacht, leeftijd, ervaring of afkomst niet zo belangrijk. Wat wij belangrijk vinden is dat iemand kansen ziet in de IT-wereld en die met beide handen vastgrijpt.
+
+**Pagina (filmpje)** <BR>
+Voordat de bootcamp begon waren wij al bezig met CodeGorilla. Eerst werden we uitgedaagd met een onmogelijke casus die wij binnen een week moesten oplossen. Vervolgens werden we in het diepe gegooid tijdens een 30-urige hackathon. Zware proeven die dienden als selectierondes om te bepalen wie wel en niet mee mochten doen aan de bootcamp. We dachten even op adem te kunnen komen, dat dachten we verkeerd. Als overgebleven groep deelnemers gingen wij gelijk aan de slag met het bouwen van een website. Deze website. Wat moesten we daarvoor leren en doen? Brainstormen, overleggen, kennisdelen, plannen, scrum, pitchen, coderen, veel lachen, productplanningen opstellen, productpresentaties geven, kortom, (gezonde) werkdruk waardoor wij optimaal leren presteren als collectief. Je leert en tegelijkertijd help  je elkaar leren. 
+
+**Pagina (wie zijn de gorilla’s)** <BR>
+De Gorilla’s zijn <<aantal>> dagen geleden gestart bij CodeGorilla met het leren coderen in HTML 5, CSS, JavaScript, PHP, Unity, MongoDB en meer. De meeste van ons hadden nog nooit een regel code gezien, of gehoord van Agile en ondernemend leren. Deze website is gemaakt door dezelfde CodeGorilla’s en is nog deels “under contruction”. Met doorzettingsvermogen, team spirit, out of the box denken en passie voor het coderen bouwen wij aan deze website en we zijn nog lang niet klaar.
